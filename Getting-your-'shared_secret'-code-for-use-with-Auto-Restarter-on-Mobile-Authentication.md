@@ -1,6 +1,8 @@
-Note 1: This is not needed if you are on Email Authentication.
+Note 1: This page is intended for stidler.com users
 
-Note 2: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
+Note 2: This is not needed if you are using Email Authentication.
+
+Note 3: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
 
 ---
 
