@@ -56,4 +56,13 @@ You can open this file with Notepad++. The format is a little weird but you can 
 
 `"shared_secret":"#############################",`
 
+# Getting Shared Secret from Steam Desktop Authenticator (Windows)
+
+If you can't do the above options there's always Steam Desktop Authenticator:
+https://github.com/Jessecar96/SteamDesktopAuthenticator
+
+To get the shared_secret, open your SteamDesktopAuth folder and open 'maFiles', in there will be your code.
+
+---
+
 ![Shared_secret](https://i.gyazo.com/45cecae6f515d8bdc0ff7fd1f624f464.png)
