@@ -1,3 +1,7 @@
+Note: This is not needed if you are on Email Authentication.
+
+---
+
 # Getting Shared Secret from Android (Windows)
 
 When you install the Steam Mobile App on an Android device, you are required to use it to generate your SteamGuard codes. For us to automate this with Auto-Restarter without using your phone every time, you need to get the Shared Secret from your phone.
@@ -14,7 +18,7 @@ The file you will need is:
 
 If you don't have a rooted phone, you will not be able to access the /data folder, even if you install Root Explorer.
 
-##### Inside of the file you will find a few entries you will need.
+##### Inside of the file you will find a few entries you will need:
 
 `"shared_secret":"#############################",`
 
@@ -46,6 +50,6 @@ This is the file you want. Right click it and hit to "Export to Folder".
 
 You can open this file with Notepad++. The format is a little weird but you can figure it out. It lists the entry names in order, then the entries following it in the same order.
 
-##### Inside of the file you will find a few entries you will need.
+##### Inside of the file you will find a few entries you will need:
 
 `"shared_secret":"#############################",`
