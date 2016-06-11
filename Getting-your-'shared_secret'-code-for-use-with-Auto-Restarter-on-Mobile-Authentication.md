@@ -55,3 +55,5 @@ You can open this file with Notepad++. The format is a little weird but you can 
 ##### Inside of the file you will find a few entries you will need:
 
 `"shared_secret":"#############################",`
+
+![Shared_secret](https://i.gyazo.com/45cecae6f515d8bdc0ff7fd1f624f464.png)
