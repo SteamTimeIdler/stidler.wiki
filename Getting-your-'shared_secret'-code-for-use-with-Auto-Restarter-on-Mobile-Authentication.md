@@ -1,4 +1,6 @@
-Note: This is not needed if you are on Email Authentication.
+Note 1: This is not needed if you are on Email Authentication.
+
+Note 2: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
 
 ---
 
