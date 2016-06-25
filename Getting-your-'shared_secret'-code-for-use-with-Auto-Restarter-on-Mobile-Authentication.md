@@ -71,6 +71,8 @@ Open the file with your steamID in Notepad and your code will be inside.
 
 `"shared_secret":"#############################",`
 
+NOTE: If the file is a big jumble of words that is because you added a password. If you don't add a password then it won't be encrypted.
+
 ---
 
 ![Shared_secret](https://i.gyazo.com/45cecae6f515d8bdc0ff7fd1f624f464.png)
