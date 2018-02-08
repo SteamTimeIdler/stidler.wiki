@@ -4,11 +4,13 @@ Note 2: This is not needed if you are using Email Authentication.
 
 Note 3: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
 
+Note 4: If your File that contains the shared_secret is partially encrypted and you cannot see/pick out the code then it probably still does show. Generally the shared_secret ends with an equals (=) and is around 28 characters including the equals. If you are really struggling to find it in the encrypted file you can add the [stidler.com Owner on Steam (me)](http://steamcommunity.com/id/tirone/) and I will be able to pick it out for you. (I recommend you hide parts of the code so you don't have an image hosted publicly that contains your shared_secret as it can be used to generate Authentication codes (Providing you know the linked Steam username and password as well).
+
 ---
 
 # Getting Shared Secret from Android (Windows)
 
-When you install the Steam Mobile App on an Android device, you are required to use it to generate your SteamGuard codes. For us to automate this with Auto-Restarter without using your phone every time, you need to get the Shared Secret from your phone.
+When you install the Steam Mobile App on an Android device, you are required to use it to generate your SteamGuard codes. For us to automate this with AutoRestarter without using your phone every time, you need to get the Shared Secret from your phone.
 
 You can only do this with a rooted Android. (Valve recently patched the un-rooted method):
 
@@ -30,7 +32,7 @@ If you don't have a rooted phone, you will not be able to access the /data folde
 
 # Getting Shared Secret from iOS (Windows)
 
-When you install the Steam Mobile App on an iPhone, you are required to use it to generate your SteamGuard codes. For us to automate this with Auto-Restarter without using your phone every time, you need to get the Shared Secret from your phone.
+When you install the Steam Mobile App on an iPhone, you are required to use it to generate your SteamGuard codes. For us to automate this with AutoRestarter without using your phone every time, you need to get the Shared Secret from your phone.
 
 To get your shared secret from your iOS device, you will first need to make a backup of your device in iTunes.
 
