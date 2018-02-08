@@ -4,7 +4,7 @@ Note 2: This is not needed if you are using Email Authentication.
 
 Note 3: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
 
-Note 4: If your File that contains the shared_secret is partially encrypted and you cannot see/pick out the code then it probably still does show. Generally the shared_secret ends with an equals (=) and is around 28 characters including the equals. If you are really struggling to find it in the encrypted file you can add the [stidler.com Owner on Steam (me)](http://steamcommunity.com/id/tirone/) and I will be able to pick it out for you. (I recommend you hide parts of the code so you don't have an image hosted publicly that contains your shared_secret as it can be used to generate Authentication codes (Providing you know the linked Steam username and password as well).
+Note 4: If your File that contains the shared_secret is partially encrypted and you cannot see/pick out the code then it probably still does show. Generally the shared_secret ends with an equals (=) and is around 28 characters including the equals. If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://steamtimeidler.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly that contains your shared_secret as it can be used to generate Authentication codes (Providing you know the linked Steam username and password as well).
 
 ---
 
