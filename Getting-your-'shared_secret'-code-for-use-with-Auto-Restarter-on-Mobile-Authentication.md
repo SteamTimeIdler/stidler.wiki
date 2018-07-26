@@ -52,13 +52,10 @@ Then browse to:
 
 `\Documents\Steamguard-STEAMID64`
 
-This is the file you want. Right click it and hit to **"View in Explorer"** NOT "Export to Folder".
+This is the file you want. Right click it and click **"View in Explorer"** NOT "Export to Folder".
 
-Now open this file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ to have it picked out for you :)
+Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ to have it picked out for you :)
 
-##### Inside of the file you will find a few entries you will need:
-
-`"shared_secret":"#############################",`
 
 # Getting Shared Secret from Steam Desktop Authenticator (Windows)
 
