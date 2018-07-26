@@ -54,7 +54,7 @@ Then browse to:
 
 This is the file you want. Right click it and click **"View in Explorer"** NOT "Export to Folder".
 
-Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ to have it picked out for you :)
+Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
 
 # Getting Shared Secret from Steam Desktop Authenticator (Windows)
