@@ -56,7 +56,7 @@ This is the file you want. Right click it and click **"View in Explorer"** NOT "
 
 Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
-Note: The Generated Auth Code should match the auth code on your phone. That's how you know if it's worked or not!
+Note: The Generated Auth Code on SteamTimeIdler should match the auth code on your phone. That's how you know if it's worked or not!
 
 # Getting Shared Secret from Steam Desktop Authenticator (Windows)
 
@@ -73,7 +73,7 @@ Open the file with your steamID in Notepad and your code will be inside.
 
 NOTE: If the file is a big jumble of words that is because you added a password. If you don't add a password then it won't be encrypted.
 
-Note: The Generated Auth Code should match the auth code on your desktop app. That's how you know if it's worked or not!
+Note: The Generated Auth Code on SteamTimeIdler should match the auth code on your desktop app. That's how you know if it's worked or not!
 
 ---
 
