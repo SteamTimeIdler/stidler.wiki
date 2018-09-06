@@ -34,7 +34,7 @@ If you don't have a rooted phone, you will not be able to access the /data folde
 
 When you install the Steam Mobile App on an iPhone, you are required to use it to generate your SteamGuard codes. For us to automate this with AutoRestarter without using your phone every time, you need to get the Shared Secret from your phone.
 
-To get your shared secret from your iOS device, you will first need to make a backup of your device in iTunes.
+To get your shared secret from your iOS device, you will first need to make a backup of your device in iTunes. (NOTE: iTunes should be downloaded through the Apple website and not over the Windows store.)
 
 To browse your backup, you need to install iExplorer.
 
