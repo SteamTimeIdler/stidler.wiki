@@ -1,3 +1,7 @@
+# SteamTimeIdler.com shared_secret tutorial
+
+**IMPORTANT NOTE: DO NOT SHARE YOUR shared_secret CODE. There have been fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com).**
+
 Note 1: This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
 Note 2: This is not needed if you are using Email Authentication.
