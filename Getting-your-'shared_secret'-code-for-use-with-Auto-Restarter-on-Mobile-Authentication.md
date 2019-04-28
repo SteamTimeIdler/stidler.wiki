@@ -3,7 +3,7 @@
 Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommunity.com/id/tirone)
 
 
-**IMPORTANT NOTE: DO NOT SHARE YOUR shared_secret CODE. There have been fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious where ever you enter your shared_secret code.**
+**IMPORTANT NOTE: DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious where ever you enter your shared_secret code.**
 
 Note 1: This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
