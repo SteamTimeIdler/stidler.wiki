@@ -1,4 +1,4 @@
-Note 1: This page is intended for stidler.com users
+Note 1: This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
 Note 2: This is not needed if you are using Email Authentication.
 
