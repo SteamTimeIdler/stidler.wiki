@@ -3,17 +3,31 @@
 Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommunity.com/id/tirone)
 
 
-**IMPORTANT NOTE: DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious where ever you enter your shared_secret code.**
+**IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious where ever you enter your shared_secret code.
 
-Note 1: This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
+**Note 1:** This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
-Note 2: This is not needed if you are using Email Authentication.
+**Note 2:** This is not needed if you are using Email Authentication.
 
-Note 3: Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
+**Note 3:** Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
 
-Note 4: If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://steamtimeidler.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly. It can be used to generate Authentication codes.
+**Note 4:** If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://steamtimeidler.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly. It can be used to generate Authentication codes.
 
----
+
+Contents:
+* [Getting Shared Secret from Android (Windows)](https://github.com/SteamTimeIdler/stidler/wiki/Getting-your-'shared_secret'-code-for-use-with-Auto-Restarter-on-Mobile-Authentication#getting-shared-secret-from-android-windows)
+* [Getting Shared Secret from iOS (Windows)](https://github.com/SteamTimeIdler/stidler/wiki/Getting-your-'shared_secret'-code-for-use-with-Auto-Restarter-on-Mobile-Authentication#getting-shared-secret-from-ios-windows)
+* [Getting Shared Secret from Steam Desktop Authenticator (Windows)](#getting-shared-secret-from-steam-desktop-authenticator-windows)
+
+
+---------------------
+---------------------
+---------------------
+***
+
+
+
+
 
 # Getting Shared Secret from Android (Windows)
 
