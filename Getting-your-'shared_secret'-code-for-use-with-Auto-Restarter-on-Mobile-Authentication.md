@@ -15,8 +15,8 @@ Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommun
 
 
 Contents:
-* [Getting Shared Secret from Android (Windows)](https://github.com/SteamTimeIdler/stidler/wiki/Getting-your-'shared_secret'-code-for-use-with-Auto-Restarter-on-Mobile-Authentication#getting-shared-secret-from-android-windows)
-* [Getting Shared Secret from iOS (Windows)](https://github.com/SteamTimeIdler/stidler/wiki/Getting-your-'shared_secret'-code-for-use-with-Auto-Restarter-on-Mobile-Authentication#getting-shared-secret-from-ios-windows)
+* [Getting Shared Secret from Android (Windows)](#getting-shared-secret-from-android-windows)
+* [Getting Shared Secret from iOS (Windows)](#getting-shared-secret-from-ios-windows)
 * [Getting Shared Secret from Steam Desktop Authenticator (Windows)](#getting-shared-secret-from-steam-desktop-authenticator-windows)
 
 
