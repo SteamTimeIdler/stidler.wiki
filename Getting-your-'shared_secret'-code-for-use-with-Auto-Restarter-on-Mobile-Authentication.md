@@ -9,7 +9,7 @@ Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommun
 
 **Note 2:** This is not needed if you are using Email Authentication.
 
-**Note 3:** Once you get your shared_secret you will never need to enter your mobile auth code again, the system will get it on its own even if you manually start your idles.
+**Note 3:** Once you get your shared_secret you will never need to enter your mobile auth code again, our servers will generate your auth code automatically even if you want to manually start your idles! We even offer a special feature to have your Auth codes generate on stidler.com itself
 
 **Note 4:** If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://steamtimeidler.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly. It can be used to generate Authentication codes.
 
