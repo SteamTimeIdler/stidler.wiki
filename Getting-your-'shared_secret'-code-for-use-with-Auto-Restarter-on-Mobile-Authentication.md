@@ -59,7 +59,7 @@ To get your shared secret from your iOS device, you will first need to make a ba
 
 To browse your backup, you need to install iExplorer.
 
-https://www.macroplant.com/iexplorer/download-ie3-pc
+https://macroplant.com/iexplorer
 
 Install and run iExplorer. Hit to use demo mode, and then at the bottom hit to browse backups.
 
