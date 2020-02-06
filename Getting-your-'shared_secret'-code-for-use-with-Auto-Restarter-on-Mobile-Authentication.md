@@ -7,7 +7,7 @@ Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommun
 
 **Note 1:** This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
-**Note 2:** This is not needed if you are using Email Authentication.
+**Note 2:** This is not needed if you are using Email Authentication. [UPDATE ALERT: Do not use email authentication as it is extremely insecure and unreliable for use with AutoRestarter.)
 
 **Note 3:** Once you get your shared_secret you will never need to enter your mobile auth code again, our servers will generate your auth code automatically even if you want to manually start your idles! We even offer a special feature to have your Auth codes generate on stidler.com itself
 
