@@ -45,9 +45,7 @@ The file you will need is:
 
 If you don't have a rooted phone, you will not be able to access the /data folder, even if you install Root Explorer.
 
-##### Inside of the file you will find a few entries you will need:
-
-`"shared_secret":"#############################",`
+##### Inside of the file you will find the code.
 
 ---
 
