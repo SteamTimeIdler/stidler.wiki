@@ -47,6 +47,8 @@ If you don't have a rooted phone, you will not be able to access the /data folde
 
 ##### Inside of the file you will find the code.
 
+If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
+
 ---
 
 # Getting Shared Secret from iOS (Windows)
@@ -93,6 +95,8 @@ Open the file with your steamID in Notepad and your code will be inside.
 `"shared_secret":"#############################",`
 
 NOTE: The Generated Auth Code on SteamTimeIdler should match the auth code on your desktop app. That's how you know if it's worked or not!
+
+If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
 ---
 
