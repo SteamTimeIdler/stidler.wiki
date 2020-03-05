@@ -3,7 +3,7 @@
 Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommunity.com/id/tirone)
 
 
-**IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious where ever you place your shared_secret code.
+**IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious when managing your shared_secret code.
 
 **Note 1:** This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
 
@@ -94,9 +94,7 @@ Open the file with your steamID in Notepad and your code will be inside.
 
 `"shared_secret":"#############################",`
 
-NOTE 1: If the file is a big jumble of words that is because you added a password. If you don't add a password then it won't be encrypted.
-
-NOTE 2: The Generated Auth Code on SteamTimeIdler should match the auth code on your desktop app. That's how you know if it's worked or not!
+NOTE: The Generated Auth Code on SteamTimeIdler should match the auth code on your desktop app. That's how you know if it's worked or not!
 
 ---
 
