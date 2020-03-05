@@ -3,6 +3,15 @@
 Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommunity.com/id/tirone)
 
 
+--------------------
+
+Much more detailed instructions for Stidler.com customers available at:
+
+https://steamtimeidler.com/shared_secret
+
+--------------------
+
+
 **IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious when managing your shared_secret code.
 
 **Note 1:** This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
