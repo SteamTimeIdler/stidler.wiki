@@ -98,9 +98,9 @@ NOTE 2: The Generated Auth Code on SteamTimeIdler should match the auth code on 
 # Getting Shared Secret from Steam Desktop Authenticator (Windows)
 
 If you can't do the above options there's always Steam Desktop Authenticator:
-https://github.com/Jessecar96/SteamDesktopAuthenticator
+https://github.com/Jessecar96/SteamDesktopAuthenticator (Scroll down to 'detailed setup instructions' and follow the bullet points)
 
-To get the shared_secret, open your SteamDesktopAuth folder and open 'maFiles'
+Once installed and setup, to get the shared_secret, open your SteamDesktopAuth folder and open 'maFiles'
 
 Open the file with your steamID in Notepad and your code will be inside.
 
