@@ -11,6 +11,11 @@ https://steamtimeidler.com/shared_secret
 
 --------------------
 
+# THIS METHOD NOW ONLY WORKS WITH DESKTOP AUTHENTICATION -> [#](#getting-shared-secret-from-steam-desktop-authenticator-windows)
+1. Go to: https://github.com/Jessecar96/SteamDesktopAuthenticator and scroll down to 'detailed setup instructions'. Follow that through.
+2. Once downloaded, installed and setup scroll down to "[Getting Shared Secret from Steam Desktop Authenticator (Windows)](#getting-shared-secret-from-steam-desktop-authenticator-windows)"
+
+--------------------
 
 **IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious when managing your shared_secret code.
 
