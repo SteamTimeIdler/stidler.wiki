@@ -114,6 +114,6 @@ If you are unsure how to get the code, then add: https://steamcommunity.com/id/t
 
 ---
 
-If you want to continue receiving your 2factor authentication code on your phone then simply navigate to stidler.com on your mobile browser and open your AutoRestarter popup window. If you still want to receive codes via an authentication app you can use ![Aegis](https://github.com/beemdevelopment/Aegis) - ![How to add Steam to Aegis](https://github.com/beemdevelopment/Aegis/issues/390)
+If you want to continue receiving your 2factor authentication code on your phone then simply navigate to stidler.com on your mobile browser and open your AutoRestarter popup window. If you still want to receive codes via an authentication app you can use [Aegis](https://github.com/beemdevelopment/Aegis) - [How to add Steam to Aegis](https://github.com/beemdevelopment/Aegis/issues/390)
 
 ![Shared_secret](https://i.gyazo.com/45cecae6f515d8bdc0ff7fd1f624f464.png)
