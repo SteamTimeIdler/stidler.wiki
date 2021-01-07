@@ -67,6 +67,9 @@ If you are unsure how to get the code, then add: https://steamcommunity.com/id/t
 
 # Getting Shared Secret from iOS (Windows)
 
+Note: If you have issues with ios check this page out: https://forums.backpack.tf/topic/45995-guide-how-to-get-your-shared-secret-from-ios-device-steam-mobile/
+
+
 When you install the Steam Mobile App on an iPhone, you are required to use it to generate your SteamGuard codes. For us to automate this with AutoRestarter without using your phone every time, you need to get the Shared Secret from your phone.
 
 To get your shared secret from your iOS device, you will first need to make a backup of your device in iTunes. (NOTE: iTunes should be downloaded through the Apple website and not over the Windows store.)
