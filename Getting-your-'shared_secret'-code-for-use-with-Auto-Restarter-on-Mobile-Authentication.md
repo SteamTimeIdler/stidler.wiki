@@ -2,10 +2,12 @@
 
 Written and compiled by: [Ti Rone - Owner of IdleSteam](https://steamcommunity.com/id/tirone)
 
+(SteamTimeIdler.com has been renamed to IdleSteam.com)
+
 
 --------------------
 
-Much more detailed instructions for Stidler.com customers available at:
+Much more detailed instructions for IdleSteam.com customers available at:
 
 https://IdleSteam.com/shared_secret
 
