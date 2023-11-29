@@ -125,6 +125,6 @@ If you are unsure how to get the code, then add: https://steamcommunity.com/id/t
 
 If you want to continue receiving your 2factor authentication code on your phone then simply navigate to idlesteam.com on your mobile browser and open your AutoRestarter popup window. If you still want to receive codes via an authentication app you can use:
 
-1. [2FAS](https://2fas.com/support/2fas-mobile-app/how-to-add-a-steam-guard-token/) - [How to add Steam Guard to 2FAS]()
+1. [2FAS](https://2fas.com/) - [How to add Steam Guard to 2FAS](https://2fas.com/support/2fas-mobile-app/how-to-add-a-steam-guard-token/)
 2. [Aegis](https://github.com/beemdevelopment/Aegis) - [How to add Steam Guard to Aegis](https://github.com/beemdevelopment/Aegis/issues/390)
 
