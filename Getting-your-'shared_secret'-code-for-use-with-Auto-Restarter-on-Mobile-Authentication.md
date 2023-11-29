@@ -1,13 +1,13 @@
-### SteamTimeIdler.com shared_secret tutorial
+### IdleSteam.com shared_secret tutorial
 
-Written and compiled by: [Ti Rone - Owner of SteamTimeIdler](https://steamcommunity.com/id/tirone)
+Written and compiled by: [Ti Rone - Owner of IdleSteam](https://steamcommunity.com/id/tirone)
 
 
 --------------------
 
 Much more detailed instructions for Stidler.com customers available at:
 
-https://steamtimeidler.com/shared_secret
+https://IdleSteam.com/shared_secret
 
 --------------------
 
@@ -17,15 +17,15 @@ https://steamtimeidler.com/shared_secret
 
 --------------------
 
-**IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (SteamTimeIdler)](https://steamtimeidler.com). Please be VERY cautious when managing your shared_secret code.
+**IMPORTANT:** DO NOT SHARE YOUR shared_secret CODE. There are fake idling sites that ask for your shared_secret and then steal your items/account. These websites have no relation to [stidler.com (IdleSteam)](https://IdleSteam.com). Please be VERY cautious when managing your shared_secret code.
 
-**Note 1:** This page is intended for [stidler.com (SteamTimeIdler)](https://steamtimeidler.com) users
+**Note 1:** This page is intended for [stidler.com (IdleSteam)](https://IdleSteam.com) users
 
 **Note 2:** This is not needed if you are using Email Authentication. [UPDATE ALERT: Do not use email authentication as it is extremely insecure and unreliable for use with AutoRestarter.)
 
 **Note 3:** Once you get your shared_secret you will never need to enter your mobile auth code again, our servers will generate your auth code automatically even if you want to manually start your idles! We even offer a special feature to have your Auth codes generate on stidler.com itself
 
-**Note 4:** If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://steamtimeidler.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly. It can be used to generate Authentication codes.
+**Note 4:** If you are really struggling to find it in the encrypted file you can leave a comment on [stidler.com Owner's profile on Steam (me)](http://steamcommunity.com/id/tirone/) and I will add you and pick it out for you or you can [Request a Steam Add](https://IdleSteam.com/support/request-a-steam-friend-invite/). (I recommend you hide parts of the code so you don't have an image hosted publicly. It can be used to generate Authentication codes.
 
 
 Contents:
@@ -61,7 +61,7 @@ If you don't have a rooted phone, you will not be able to access the /data folde
 
 ##### Inside of the file you will find the code.
 
-If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
+If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://IdleSteam.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
 ---
 
@@ -92,11 +92,11 @@ Then browse to:
 
 This is the file you want. Right click it and click **"View in Explorer"** NOT "Export to Folder".
 
-Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
+Now open the file with Notepad++. The format is a little weird - your shared_secret is inside. If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://IdleSteam.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
 NOTE 1: There may be weird characters in the text file and it may look all strange, but you've probably got the right file. It's just extracting the correct bit of text
 
-NOTE 2: The Generated Auth Code on SteamTimeIdler should match the auth code on your phone. That's how you know if it's worked or not!
+NOTE 2: The Generated Auth Code on IdleSteam should match the auth code on your phone. That's how you know if it's worked or not!
 
 # Getting Shared Secret from Steam Desktop Authenticator (Windows)
 
@@ -111,9 +111,9 @@ Open the file with your steamID in Notepad and your code will be inside.
 
 `"shared_secret":"#############################",`
 
-NOTE: The Generated Auth Code on SteamTimeIdler should match the auth code on your desktop app. That's how you know if it's worked or not!
+NOTE: The Generated Auth Code on IdleSteam should match the auth code on your desktop app. That's how you know if it's worked or not!
 
-If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://steamtimeidler.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
+If you are unsure how to get the code, then add: https://steamcommunity.com/id/tirone/ or [request a steam add](https://IdleSteam.com/support/request-a-steam-friend-invite/) to have it picked out for you :)
 
 ---
 
