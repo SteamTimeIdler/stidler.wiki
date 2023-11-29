@@ -4,9 +4,6 @@ Written and compiled by: [Ti Rone - Owner of IdleSteam](https://steamcommunity.c
 
 (SteamTimeIdler.com has been renamed to IdleSteam.com)
 
-
---------------------
-
 Much more detailed instructions for IdleSteam.com customers available at:
 
 https://IdleSteam.com/shared_secret
